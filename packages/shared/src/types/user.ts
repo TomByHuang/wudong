@@ -146,9 +146,3 @@ export interface PaginatedResponse<T> {
   page: number;
   pageSize: number;
 }
-
-export interface ApiResponse<T = unknown> {
-  code: number;
-  data: T;
-  message: string;
-}
