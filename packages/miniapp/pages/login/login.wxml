@@ -1,0 +1,8 @@
+<view class="login-container">
+  <view class="login-card">
+    <view class="login-title">乌东文旅管理</view>
+    <input class="login-input" placeholder="用户名" bindinput="onUsernameInput" />
+    <input class="login-input" password placeholder="密码" bindinput="onPasswordInput" />
+    <button class="login-btn" type="primary" loading="{{loading}}" bindtap="onLogin">登录</button>
+  </view>
+</view>

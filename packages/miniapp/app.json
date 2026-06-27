@@ -1,0 +1,9 @@
+{
+  "pages": ["pages/login/login", "pages/index/index"],
+  "window": {
+    "navigationBarTitleText": "乌东文旅管理",
+    "navigationBarBackgroundColor": "#fff"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

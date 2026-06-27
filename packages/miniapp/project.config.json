@@ -1,0 +1,25 @@
+{
+  "description": "乌东文旅管理后台 - 管理员端",
+  "packOptions": { "ignore": [] },
+  "setting": {
+    "bundle": false,
+    "userConfirmedBundleSwitch": false,
+    "urlCheck": true,
+    "scopeDataCheck": false,
+    "coverView": true,
+    "es6": true,
+    "postcss": true,
+    "compileHotReLoad": false,
+    "lazyloadPlaceholderEnable": false,
+    "preloadBackgroundData": false,
+    "minified": true,
+    "autoAudits": false,
+    "newFeature": true,
+    "nodeModules": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true
+  },
+  "appid": "your-app-id",
+  "projectname": "wudong-admin-miniapp",
+  "libVersion": "3.3.0"
+}

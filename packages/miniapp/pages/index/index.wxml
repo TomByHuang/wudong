@@ -1,0 +1,10 @@
+<view class="index-container">
+  <view class="pending-section">
+    <view class="section-title">待办事项</view>
+    <view class="pending-card" wx:for="{{pendingItems}}" wx:key="key" bindtap="goToPage" data-url="{{item.url}}">
+      <text class="pending-label">{{item.label}}</text>
+      <text class="pending-count">{{item.count}}</text>
+    </view>
+  </view>
+  <view class="logout-btn" bindtap="onLogout">退出登录</view>
+</view>
