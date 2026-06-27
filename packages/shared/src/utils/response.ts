@@ -1,5 +1,11 @@
 import { ErrorCodes, ErrorMessages } from '../constants/error-codes';
 
+export interface ApiResponse<T = any> {
+  code: number;
+  data: T;
+  message: string;
+}
+
 export function success<T = unknown>(data: T, message = 'success') {
   return { code: ErrorCodes.SUCCESS, data, message };
 }
