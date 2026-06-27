@@ -8,6 +8,7 @@ import { join } from 'path';
 import { ResponseMiddleware } from './global';
 import { AuthMiddleware } from './middleware/AuthMiddleware';
 import { PermissionMiddleware } from './middleware/PermissionMiddleware';
+import { LogMiddleware } from './middleware/LogMiddleware';
 
 @Configuration({
   imports: [koa, orm, jwt, validate, captcha],
@@ -18,6 +19,6 @@ export class ContainerConfiguration implements ILifeCycle {
   app: koa.Application;
 
   async onReady() {
-    this.app.useMiddleware([ResponseMiddleware, AuthMiddleware, PermissionMiddleware]);
+    this.app.useMiddleware([ResponseMiddleware, AuthMiddleware, PermissionMiddleware, LogMiddleware]);
   }
 }
