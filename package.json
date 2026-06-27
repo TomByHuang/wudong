@@ -1,0 +1,19 @@
+{
+  "name": "wudong-admin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter @wudong/api dev",
+    "dev:web": "pnpm --filter @wudong/web dev",
+    "build:shared": "pnpm --filter @wudong/shared build",
+    "build:api": "pnpm --filter @wudong/api build",
+    "build:web": "pnpm --filter @wudong/web build",
+    "build": "pnpm build:shared && pnpm build:api && pnpm build:web",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
