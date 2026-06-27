@@ -7,6 +7,7 @@ import * as captcha from '@midwayjs/captcha';
 import { join } from 'path';
 import { ResponseMiddleware } from './global';
 import { AuthMiddleware } from './middleware/AuthMiddleware';
+import { PermissionMiddleware } from './middleware/PermissionMiddleware';
 
 @Configuration({
   imports: [koa, orm, jwt, validate, captcha],
@@ -17,6 +18,6 @@ export class ContainerConfiguration implements ILifeCycle {
   app: koa.Application;
 
   async onReady() {
-    this.app.useMiddleware([ResponseMiddleware, AuthMiddleware]);
+    this.app.useMiddleware([ResponseMiddleware, AuthMiddleware, PermissionMiddleware]);
   }
 }
