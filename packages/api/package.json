@@ -1,0 +1,33 @@
+{
+  "name": "@wudong/api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_ENV=local midway-bin dev --ts",
+    "build": "midway-bin build",
+    "start": "node dist/bootstrap.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@midwayjs/core": "^3.16.0",
+    "@midwayjs/web": "^3.16.0",
+    "@midwayjs/typeorm": "^3.16.0",
+    "@midwayjs/jwt": "^3.16.0",
+    "@midwayjs/validate": "^3.16.0",
+    "@midwayjs/captcha": "^3.16.0",
+    "typeorm": "^0.3.20",
+    "mysql2": "^3.9.0",
+    "ioredis": "^5.4.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "@wudong/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@midwayjs/cli": "^1.4.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.11.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.4.0"
+  }
+}
